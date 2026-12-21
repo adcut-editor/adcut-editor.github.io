@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AdCut | Video editor for product ads</title>
+<meta name="description" content="AdCut is a Windows video editor that finds the best take of every line, cuts the pauses and adds captions, then hands you a full timeline. Free for 7 days, then $9 a month.">
+<meta property="og:title" content="AdCut, the video editor for people with something to sell"><meta property="og:description" content="Raw clips to finished product ad, on your own Windows computer. Free for 7 days."><meta property="og:image" content="media/share.jpg">
+<meta name="theme-color" content="#c5cacb"><link rel="icon" href="media/icon.svg"><link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#main"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#14191b" d="M3 16 13 5h14a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H13z"/><circle cx="13" cy="16" r="2.5" fill="#f5b83d"/></svg>AdCut</a>
+  <a href="#editor">The editor</a><a href="#price">Price</a><a href="#questions">Questions</a>
+</header>
+<main id="main">
+<section class="hero">
+  <picture><source media="(max-width:760px)" srcset="media/hero-tall.jpg"><img src="media/hero.jpg" alt="" fetchpriority="high"></picture>
+  <div class="say">
+    <h1>The video editor for people with something to sell</h1>
+    <p>AdCut listens to your raw clips, keeps the best take of every line, cuts the pauses and adds captions. Then it hands you a full timeline to make the ad yours.</p>
+    <div class="go"><a class="btn main" data-download href="#price">Download for Windows</a><a class="btn plain" href="#proof">Watch an ad it made</a></div>
+    <p class="fine">Free for 7 days. No card needed.</p>
+  </div>
+  <div class="cutter" id="cutter">
+    <div class="bar"><p><b id="cutTitle">A raw take</b> <span id="cutTime"></span></p><button class="btn cut" id="cutBtn">Auto edit this take</button></div>
+    <ol class="strip" id="strip" aria-live="off"></ol>
+  </div>
+</section>
+
+<section class="proof" id="proof">
+  <div class="words"><h2>Same footage,<br> before and after</h2>
+    <p>First, the clip as it was recorded. Next to it, the ad AdCut exported. The auto edit chose the takes, cut the pauses and wrote the captions. We swapped in close-ups and added the title and price on the timeline.</p>
+    <p class="fine">We made the bottle, the footage and the voice-over on a computer for this page. The edit was made in AdCut. The videos play without sound.</p>
+    <button class="btn plain" id="both">Play both</button></div>
+  <figure><video id="raw" src="media/raw.mp4" poster="media/raw.jpg" muted playsinline preload="metadata" aria-label="The raw clip: one long shot of a green bottle"></video><figcaption>Raw clip <span data-len="raw"></span></figcaption></figure>
+  <figure><video id="ad" src="media/ad.mp4" poster="media/ad.jpg" muted playsinline preload="metadata" aria-label="The finished ad with captions, close-ups and a price card"></video><figcaption>Finished ad <span data-len="ad"></span></figcaption></figure>
+</section>
+
+<section class="made" id="cutdemo">
+  <figure><video id="made" src="media/made.mp4" poster="media/made.jpg" playsinline preload="metadata" aria-label="A 12 second ad for a water bottle in four colors, edited in AdCut"></video></figure>
+  <div class="words"><h2>A whole ad, cut in AdCut</h2>
+    <p>Four shots, a split screen, animated text and a music track, timed to the beat on the AdCut timeline and exported for vertical feeds.</p>
+    <p class="fine">We rendered the bottle shots and wrote the music for this page. This one has sound.</p>
+    <button class="btn main" id="madeBtn">Play with sound</button></div>
+</section>
+
+<section class="editor" id="editor">
+  <div class="words"><h2>The quick edit is only the start</h2><p>Every cut lands on a real timeline, so you can change anything AdCut decided.</p></div>
+  <div class="tabs" role="tablist" aria-label="Workspaces">
+    <button role="tab" id="t-edit" aria-controls="shot" aria-selected="true">Edit</button><button role="tab" id="t-color" aria-controls="shot" aria-selected="false" tabindex="-1">Color</button><button role="tab" id="t-audio" aria-controls="shot" aria-selected="false" tabindex="-1">Audio</button><button role="tab" id="t-library" aria-controls="shot" aria-selected="false" tabindex="-1">Library</button>
+  </div>
+  <figure id="shot" role="tabpanel" aria-labelledby="t-edit"><img src="media/app-edit.jpg" width="1920" height="1080" alt="The AdCut editor with the finished bottle ad on the timeline"><figcaption></figcaption></figure>
+</section>
+
+<section class="inside">
+  <h2>What's on the timeline</h2>
+  <dl>
+    <div style="--c:var(--video)"><dt>Video</dt><dd>Best take of each line, silence removal, 2 or 3 panel split screen, 15 kinds of cut, speed curves, slow motion, reverse, freeze frame, stabilizer</dd></div>
+    <div style="--c:var(--cap)"><dt>Captions</dt><dd>Written from your voice, timed to each word, and editable</dd></div>
+    <div style="--c:var(--text)"><dt>Text and stickers</dt><dd>10 ad templates, 17 text styles, 40 stickers, 45 animations in and out, 18 loops, keyframes, motion tracking</dd></div>
+    <div style="--c:#8d3f6d"><dt>Color and effects</dt><dd>About 30 filters, color wheels, curves and scopes, .cube LUTs, green screen, blend modes, adjustment layers</dd></div>
+    <div style="--c:var(--audio)"><dt>Sound</dt><dd>Voice clean-up, voice-over recording, music that drops under speech, beat markers, export levelled for social feeds</dd></div>
+  </dl>
+</section>
+
+<section class="price" id="price">
+  <div><h2>$9<small>a month, every feature</small></h2><p>Use it on up to 2 computers. Cancel whenever you like and keep every video you made.</p>
+    <div class="go"><a class="btn amber" data-download href="#price">Download the free trial</a><a class="btn ghost" href="https://buy.polar.sh/polar_cl_MiCPm7nQXVdzAeAc6rbWc8hJYpiIaqf5Cn1jZ3S5KZY">Subscribe</a></div></div>
+  <ol>
+    <li><h3>Try it for 7 days</h3><p>Install AdCut and use all of it. You don't need a card or an account.</p></li>
+    <li><h3>Subscribe to keep exporting</h3><p>Pay through Polar and get a license key straight away.</p></li>
+    <li><h3>Stop any time</h3><p>You can still open and edit your projects. Only exporting needs a subscription.</p></li>
+  </ol>
+</section>
+
+<section class="ask" id="questions">
+  <h2>Before you download</h2>
+  <div>
+  <details open><summary>What computer do I need?</summary><p>A 64-bit computer with Windows 11, 4 GB of free space and an internet connection for the first start. A graphics card makes exports faster but isn't required. There is no Mac or phone version.</p></details>
+  <details><summary>Are my clips uploaded?</summary><p>No. Listening, editing and exporting all happen on your computer. AdCut goes online to download its speech model once and to check your license.</p></details>
+  <details><summary>Windows says “unknown publisher”. Why?</summary><p>AdCut is new and its installer isn't signed yet, so Windows shows a warning. Only install the file you downloaded from this page. If you would rather wait for the signed version, write to us and we'll tell you when it's ready.</p></details>
+  <details><summary>Which languages does it understand?</summary><p>AdCut works best with English. For other languages it downloads a larger speech model, about 3 GB. The app itself is in English.</p></details>
+  <details><summary>Does it generate video or avatars with AI?</summary><p>No. AdCut edits the footage you filmed. The AI part is the listening: it turns your speech into text to find takes, pauses and captions.</p></details>
+  <details><summary>What can't it do?</summary><p>Exports go up to 1080p, not 4K. There is no multicam editing and no background removal without a green screen. The preview takes a moment to refresh after each change.</p></details>
+  <details><summary>Can I get a refund?</summary><p>Yes. Write to us within 14 days of your first payment and we'll refund it in full. The details are on the <a href="refunds.html">refunds page</a>.</p></details>
+  </div>
+</section>
+</main>
+<footer><p>© 2026 Adcut</p><nav aria-label="Legal"><a href="terms.html">Terms of use</a> <a href="privacy.html">Privacy</a> <a href="refunds.html">Refunds</a> <a href="https://polar.sh/adcut/portal">Manage subscription</a> <a href="mailto:adcutvideoeditor@gmail.com">Contact</a></nav></footer>
+<script src="site.js?v=3"></script>
+</body>
+</html>
