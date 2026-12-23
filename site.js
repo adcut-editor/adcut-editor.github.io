@@ -1,5 +1,5 @@
 /* Set DOWNLOAD to the address of the installer once it is online. Until then the download buttons lead to the price section. */
-const DOWNLOAD = "https://github.com/adcut-editor/adcut-editor.github.io/releases/latest/download/AdCut-Setup-1.0.0.exe";
+const DOWNLOAD = "https://github.com/adcut-editor/adcut-editor.github.io/releases/latest/download/AdCut-Setup-1.0.1.exe";
 /* The raw take from the demo project: each line AdCut heard, the pauses between, and what its auto edit kept. */
 const TAKE = { parts: [
   {"d": 1.8, "t": "This bottle keeps, uh"},
